@@ -13,7 +13,7 @@
   ],
   "mean_test_accuracy": 83.49,
   "std_test_accuracy": 1.228820572744448,
-  "mean_train_time_sec": 43.55284174283346,
+  "mean_train_time_sec": 43.80119013786316,
   "run_ids": [
     "stage3drop_seed1_p0.25_inithe_lr0.01_m0.9_win5",
     "stage3drop_seed123_p0.25_inithe_lr0.01_m0.9_win5",

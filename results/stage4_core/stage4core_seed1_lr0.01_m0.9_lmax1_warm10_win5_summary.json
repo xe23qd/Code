@@ -11,9 +11,9 @@
   "stopped_epoch": 18,
   "best_val_acc": 84.61666666666666,
   "test_acc": 83.12,
-  "train_time_sec": 46.94751787185669,
+  "train_time_sec": 47.12092113494873,
   "history_csv": "./results/stage4_core/stage4core_seed1_lr0.01_m0.9_lmax1_warm10_win5_history.csv",
   "summary_json": "./results/stage4_core/stage4core_seed1_lr0.01_m0.9_lmax1_warm10_win5_summary.json",
   "best_model_path": "./results/stage4_core/stage4core_seed1_lr0.01_m0.9_lmax1_warm10_win5_best.pt",
-  "timestamp": "2026-02-17T16:50:28"
+  "timestamp": "2026-02-18T00:27:45"
 }

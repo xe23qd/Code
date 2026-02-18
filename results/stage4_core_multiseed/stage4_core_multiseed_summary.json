@@ -12,7 +12,7 @@
   ],
   "mean_test_accuracy": 82.68,
   "std_test_accuracy": 0.5106858133921472,
-  "mean_train_time_sec": 37.1044176419576,
+  "mean_train_time_sec": 38.4170610109965,
   "run_ids": [
     "stage4core_seed1_lr0.01_m0.9_lmax1_warm10_win5",
     "stage4core_seed123_lr0.01_m0.9_lmax1_warm10_win5",

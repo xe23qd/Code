@@ -1,7 +1,7 @@
 seed,weight_decay,test_acc,train_time_sec,final_weight_norm,run_id
-1,0.001,82.6300,20.7460,26.333682,stage3wd_seed1_lam0.001_inithe_lr0.01_m0.9_win5
-123,0.001,83.2800,25.2264,26.050722,stage3wd_seed123_lam0.001_inithe_lr0.01_m0.9_win5
-12345,0.001,83.2300,23.7078,26.191894,stage3wd_seed12345_lam0.001_inithe_lr0.01_m0.9_win5
+1,0.001,82.6300,21.6971,26.333682,stage3wd_seed1_lam0.001_inithe_lr0.01_m0.9_win5
+123,0.001,83.2800,26.4903,26.050722,stage3wd_seed123_lam0.001_inithe_lr0.01_m0.9_win5
+12345,0.001,83.2300,23.6110,26.191894,stage3wd_seed12345_lam0.001_inithe_lr0.01_m0.9_win5
 
-mean,,83.0467,23.2267,26.192099,
+mean,,83.0467,23.9328,26.192099,
 std,,0.3617,,,

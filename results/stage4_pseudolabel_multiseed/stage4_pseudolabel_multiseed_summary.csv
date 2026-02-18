@@ -1,7 +1,7 @@
 seed,test_acc,train_time_sec,run_id
-1,84.1600,42.6297,stage4pl_seed1_inithe_lr0.01_m0.9_lmax1_warm20_thr0.9_win5
-123,86.4300,101.4666,stage4pl_seed123_inithe_lr0.01_m0.9_lmax1_warm20_thr0.9_win5
-12345,85.9100,95.0620,stage4pl_seed12345_inithe_lr0.01_m0.9_lmax1_warm20_thr0.9_win5
+1,81.9100,22.1717,stage4pl_seed1_inithe_lr0.01_m0.9_lmax1_warm20_thr0.9_win5
+123,84.0800,45.8318,stage4pl_seed123_inithe_lr0.01_m0.9_lmax1_warm20_thr0.9_win5
+12345,83.2600,32.8482,stage4pl_seed12345_inithe_lr0.01_m0.9_lmax1_warm20_thr0.9_win5
 
-mean,85.5000,,
-std,1.1892,,
+mean,83.0833,,
+std,1.0957,,

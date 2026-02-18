@@ -13,7 +13,7 @@
   ],
   "mean_test_accuracy": 83.04666666666667,
   "std_test_accuracy": 0.36170890690351576,
-  "mean_train_time_sec": 23.226744890213013,
+  "mean_train_time_sec": 23.932807683944702,
   "final_weight_norms": [
     26.333681619328768,
     26.050722237384427,

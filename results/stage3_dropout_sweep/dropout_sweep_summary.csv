@@ -1,4 +1,4 @@
 dropout_p,test_acc,best_val_acc,stopped_epoch,train_time_sec,run_id
-0.1,82.1100,83.5250,12,16.9810,stage3drop_seed123_p0.1_inithe_lr0.01_m0.9_win5
-0.25,82.0900,83.0583,16,22.8639,stage3drop_seed123_p0.25_inithe_lr0.01_m0.9_win5
-0.5,83.2600,84.0750,42,59.0870,stage3drop_seed123_p0.5_inithe_lr0.01_m0.9_win5
+0.1,82.1100,83.5250,12,17.6703,stage3drop_seed123_p0.1_inithe_lr0.01_m0.9_win5
+0.25,82.0900,83.0583,16,23.4178,stage3drop_seed123_p0.25_inithe_lr0.01_m0.9_win5
+0.5,83.2600,84.0750,42,57.5598,stage3drop_seed123_p0.5_inithe_lr0.01_m0.9_win5

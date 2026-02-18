@@ -10,9 +10,9 @@
   "stopped_epoch": 16,
   "best_val_acc": 84.89166666666667,
   "test_acc": 83.66,
-  "train_time_sec": 16.24232792854309,
+  "train_time_sec": 15.399475812911987,
   "history_csv": "./results/stage2_raw/stage2_seed1_inituniform_fanin_lr0.01_m0.9_win5_history.csv",
   "summary_json": "./results/stage2_raw/stage2_seed1_inituniform_fanin_lr0.01_m0.9_win5_summary.json",
   "best_model_path": "./results/stage2_raw/stage2_seed1_inituniform_fanin_lr0.01_m0.9_win5_best.pt",
-  "timestamp": "2026-02-17T16:45:24"
+  "timestamp": "2026-02-18T00:22:41"
 }

@@ -6,13 +6,13 @@
     12345
   ],
   "test_accuracies": [
-    84.16,
-    86.43,
-    85.91
+    81.91,
+    84.08,
+    83.26
   ],
-  "mean_test_accuracy": 85.5,
-  "std_test_accuracy": 1.189243456992726,
-  "mean_train_time_sec": 79.71943195660909,
+  "mean_test_accuracy": 83.08333333333333,
+  "std_test_accuracy": 1.0957341526726894,
+  "mean_train_time_sec": 33.61723836263021,
   "run_ids": [
     "stage4pl_seed1_inithe_lr0.01_m0.9_lmax1_warm20_thr0.9_win5",
     "stage4pl_seed123_inithe_lr0.01_m0.9_lmax1_warm20_thr0.9_win5",

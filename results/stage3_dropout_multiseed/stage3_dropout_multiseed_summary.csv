@@ -1,7 +1,7 @@
 seed,dropout_p,test_acc,train_time_sec,run_id
-1,0.25,83.9900,56.0731,stage3drop_seed1_p0.25_inithe_lr0.01_m0.9_win5
-123,0.25,82.0900,21.8356,stage3drop_seed123_p0.25_inithe_lr0.01_m0.9_win5
-12345,0.25,84.3900,52.7499,stage3drop_seed12345_p0.25_inithe_lr0.01_m0.9_win5
+1,0.25,83.9900,56.4267,stage3drop_seed1_p0.25_inithe_lr0.01_m0.9_win5
+123,0.25,82.0900,22.1321,stage3drop_seed123_p0.25_inithe_lr0.01_m0.9_win5
+12345,0.25,84.3900,52.8448,stage3drop_seed12345_p0.25_inithe_lr0.01_m0.9_win5
 
 mean,,83.4900,,
 std,,1.2288,,

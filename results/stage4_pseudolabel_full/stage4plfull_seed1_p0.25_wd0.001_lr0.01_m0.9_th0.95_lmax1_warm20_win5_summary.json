@@ -11,12 +11,12 @@
   "warmup_epochs": 20,
   "max_epochs": 50,
   "early_stop_window": 5,
-  "stopped_epoch": 36,
-  "best_val_acc": 87.1,
-  "test_acc": 85.53,
-  "train_time_sec": 142.67953205108643,
+  "stopped_epoch": 22,
+  "best_val_acc": 84.175,
+  "test_acc": 82.95,
+  "train_time_sec": 41.583723068237305,
   "history_csv": "./results/stage4_pseudolabel_full/stage4plfull_seed1_p0.25_wd0.001_lr0.01_m0.9_th0.95_lmax1_warm20_win5_history.csv",
   "summary_json": "./results/stage4_pseudolabel_full/stage4plfull_seed1_p0.25_wd0.001_lr0.01_m0.9_th0.95_lmax1_warm20_win5_summary.json",
   "best_model_path": "./results/stage4_pseudolabel_full/stage4plfull_seed1_p0.25_wd0.001_lr0.01_m0.9_th0.95_lmax1_warm20_win5_best.pt",
-  "timestamp": "2026-02-17T18:48:24"
+  "timestamp": "2026-02-18T00:20:42"
 }

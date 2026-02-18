@@ -8,7 +8,7 @@
       "best_val_acc": 84.70833333333333,
       "test_acc": 83.41,
       "final_weight_norm": 29.26432847115956,
-      "train_time_sec": 25.342262744903564,
+      "train_time_sec": 25.571370124816895,
       "run_id": "stage3wd_seed123_lam1e-05_inithe_lr0.01_m0.9_win5"
     },
     {
@@ -17,7 +17,7 @@
       "best_val_acc": 84.74166666666666,
       "test_acc": 83.42,
       "final_weight_norm": 28.953897201360867,
-      "train_time_sec": 24.986184120178223,
+      "train_time_sec": 24.497891187667847,
       "run_id": "stage3wd_seed123_lam0.0001_inithe_lr0.01_m0.9_win5"
     },
     {
@@ -26,7 +26,7 @@
       "best_val_acc": 84.81666666666666,
       "test_acc": 83.28,
       "final_weight_norm": 26.050722237384427,
-      "train_time_sec": 24.904237747192383,
+      "train_time_sec": 24.57310700416565,
       "run_id": "stage3wd_seed123_lam0.001_inithe_lr0.01_m0.9_win5"
     },
     {
@@ -35,7 +35,7 @@
       "best_val_acc": 82.11666666666666,
       "test_acc": 81.03,
       "final_weight_norm": 13.943430917355682,
-      "train_time_sec": 25.38032579421997,
+      "train_time_sec": 24.75757122039795,
       "run_id": "stage3wd_seed123_lam0.01_inithe_lr0.01_m0.9_win5"
     }
   ]
