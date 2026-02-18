@@ -1,0 +1,20 @@
+[
+  {
+    "momentum": 0.5,
+    "test_acc": 81.56,
+    "best_val_acc": 82.79166666666667,
+    "stopped_epoch": 28
+  },
+  {
+    "momentum": 0.9,
+    "test_acc": 83.32,
+    "best_val_acc": 84.68333333333334,
+    "stopped_epoch": 18
+  },
+  {
+    "momentum": 0.99,
+    "test_acc": 81.82,
+    "best_val_acc": 82.83333333333333,
+    "stopped_epoch": 11
+  }
+]

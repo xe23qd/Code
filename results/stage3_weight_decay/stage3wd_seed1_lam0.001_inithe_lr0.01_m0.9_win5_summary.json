@@ -1,0 +1,20 @@
+{
+  "run_id": "stage3wd_seed1_lam0.001_inithe_lr0.01_m0.9_win5",
+  "stage": "stage3_weight_decay",
+  "seed": 1,
+  "weight_decay": 0.001,
+  "init_mode": "he",
+  "lr": 0.01,
+  "momentum": 0.9,
+  "max_epochs": 50,
+  "early_stop_window": 5,
+  "stopped_epoch": 16,
+  "best_val_acc": 86.13333333333334,
+  "test_acc": 84.8,
+  "train_time_sec": 14.903429746627808,
+  "final_weight_norm": 26.515005937317024,
+  "history_csv": "./results/stage3_weight_decay/stage3wd_seed1_lam0.001_inithe_lr0.01_m0.9_win5_history.csv",
+  "summary_json": "./results/stage3_weight_decay/stage3wd_seed1_lam0.001_inithe_lr0.01_m0.9_win5_summary.json",
+  "best_model_path": "./results/stage3_weight_decay/stage3wd_seed1_lam0.001_inithe_lr0.01_m0.9_win5_best.pt",
+  "timestamp": "2026-02-17T16:49:05"
+}

@@ -1,0 +1,15 @@
+{
+  "seeds": [
+    1,
+    123,
+    12345
+  ],
+  "best_supervised_name": "Stage 3 Dropout (p=0.25)",
+  "full_supervised_mu": 86.74666666666667,
+  "full_supervised_sd": 0.8207516879868931,
+  "ssl_mu": 83.13,
+  "ssl_sd": 0.58,
+  "gap_points": 3.6166666666666742,
+  "ssl_percent_of_upper": 95.83077159545034,
+  "full_supervised_time_mean_sec": 121.45045741399129
+}

@@ -1,0 +1,4 @@
+init_mode,test_acc,best_val_acc,stopped_epoch
+uniform_fanin,81.1200,82.4083,18
+normal_small,83.1400,84.1500,36
+he,83.3200,84.6833,18

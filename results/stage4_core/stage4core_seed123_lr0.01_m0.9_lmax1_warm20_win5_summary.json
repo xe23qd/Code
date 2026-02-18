@@ -1,0 +1,19 @@
+{
+  "run_id": "stage4core_seed123_lr0.01_m0.9_lmax1_warm20_win5",
+  "stage": "stage4_consistency_core",
+  "seed": 123,
+  "lr": 0.01,
+  "momentum": 0.9,
+  "lambda_max": 1.0,
+  "warmup_epochs": 20,
+  "max_epochs": 50,
+  "early_stop_window": 5,
+  "stopped_epoch": 19,
+  "best_val_acc": 86.7,
+  "test_acc": 85.24,
+  "train_time_sec": 111.35202383995056,
+  "history_csv": "./results/stage4_core/stage4core_seed123_lr0.01_m0.9_lmax1_warm20_win5_history.csv",
+  "summary_json": "./results/stage4_core/stage4core_seed123_lr0.01_m0.9_lmax1_warm20_win5_summary.json",
+  "best_model_path": "./results/stage4_core/stage4core_seed123_lr0.01_m0.9_lmax1_warm20_win5_best.pt",
+  "timestamp": "2026-02-17T18:19:10"
+}

@@ -1,0 +1,23 @@
+{
+  "stage": "stage4_full_consistency_dropout_weightdecay",
+  "seeds": [
+    1,
+    123,
+    12345
+  ],
+  "dropout_p": 0.25,
+  "weight_decay": 0.001,
+  "test_accuracies": [
+    83.13,
+    82.55,
+    83.71
+  ],
+  "mean_test_accuracy": 83.13,
+  "std_test_accuracy": 0.5799999999999983,
+  "mean_train_time_sec": 70.42488853136699,
+  "run_ids": [
+    "stage4full_seed1_p0.25_wd0.001_lr0.01_m0.9_lmax1_warm10_win5",
+    "stage4full_seed123_p0.25_wd0.001_lr0.01_m0.9_lmax1_warm10_win5",
+    "stage4full_seed12345_p0.25_wd0.001_lr0.01_m0.9_lmax1_warm10_win5"
+  ]
+}

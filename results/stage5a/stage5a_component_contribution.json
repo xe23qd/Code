@@ -1,0 +1,53 @@
+{
+  "seeds": [
+    1,
+    123,
+    12345
+  ],
+  "baseline_mu": 83.26333333333334,
+  "baseline_sd": 0.6442308075009567,
+  "rows": [
+    {
+      "config": "Baseline (RAW, uniform)",
+      "mu": 83.26333333333334,
+      "sd": 0.6442308075009567,
+      "improvement": 0.0
+    },
+    {
+      "config": "+ Preprocessing (min-max)",
+      "mu": 83.26333333333334,
+      "sd": 0.6442308075009567,
+      "improvement": 0.0
+    },
+    {
+      "config": "+ Better Init (He)",
+      "mu": 84.75333333333333,
+      "sd": 0.9392727683337432,
+      "improvement": 1.4899999999999949
+    },
+    {
+      "config": "+ Dropout (p=0.25)",
+      "mu": 85.19666666666666,
+      "sd": 0.25106440076867353,
+      "improvement": 1.933333333333323
+    },
+    {
+      "config": "+ Weight Decay (\u03bb=1e-03)",
+      "mu": 84.81666666666666,
+      "sd": 0.20550750189064323,
+      "improvement": 1.5533333333333275
+    },
+    {
+      "config": "+ Consistency CORE",
+      "mu": 82.68,
+      "sd": 0.5106858133921472,
+      "improvement": -0.5833333333333286
+    },
+    {
+      "config": "Full Pipeline",
+      "mu": 83.13,
+      "sd": 0.5799999999999983,
+      "improvement": -0.13333333333333997
+    }
+  ]
+}

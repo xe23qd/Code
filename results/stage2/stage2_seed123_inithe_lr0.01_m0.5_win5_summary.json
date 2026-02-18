@@ -1,0 +1,18 @@
+{
+  "run_id": "stage2_seed123_inithe_lr0.01_m0.5_win5",
+  "stage": "stage2",
+  "seed": 123,
+  "init_mode": "he",
+  "lr": 0.01,
+  "momentum": 0.5,
+  "max_epochs": 50,
+  "early_stop_window": 5,
+  "stopped_epoch": 28,
+  "best_val_acc": 82.79166666666667,
+  "test_acc": 81.56,
+  "train_time_sec": 38.80366778373718,
+  "history_csv": "./results/stage2/stage2_seed123_inithe_lr0.01_m0.5_win5_history.csv",
+  "summary_json": "./results/stage2/stage2_seed123_inithe_lr0.01_m0.5_win5_summary.json",
+  "best_model_path": "./results/stage2/stage2_seed123_inithe_lr0.01_m0.5_win5_best.pt",
+  "timestamp": "2026-02-17T15:03:52"
+}

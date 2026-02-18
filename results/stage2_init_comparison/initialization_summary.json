@@ -1,0 +1,20 @@
+[
+  {
+    "init_mode": "uniform_fanin",
+    "test_acc": 81.12,
+    "best_val_acc": 82.40833333333333,
+    "stopped_epoch": 18
+  },
+  {
+    "init_mode": "normal_small",
+    "test_acc": 83.14,
+    "best_val_acc": 84.15,
+    "stopped_epoch": 36
+  },
+  {
+    "init_mode": "he",
+    "test_acc": 83.32,
+    "best_val_acc": 84.68333333333334,
+    "stopped_epoch": 18
+  }
+]

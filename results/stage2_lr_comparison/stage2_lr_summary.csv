@@ -1,0 +1,4 @@
+learning_rate,test_acc,stopped_epoch
+0.001,81.2100,50
+0.01,83.3200,18
+0.1,84.7100,36
